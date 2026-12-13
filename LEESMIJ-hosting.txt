@@ -1,0 +1,12 @@
+Hosting (veilig):
+- Gebruik Vercel, Netlify of Cloudflare Pages: HTTPS standaard aan; vercel.json (Vercel) of _headers (Netlify/Cloudflare) zet de beveiligingsheaders.
+- Zet in je dashboard: HTTPS forceren, 2-factor-authenticatie op hosting en domein, sterk uniek wachtwoord per account.
+- Geen server, database, inlog of formulier; geen sleutels in de code. Houd dat zo.
+- Scripts staan in app.js (geen inline scripts).
+- De PDF's in pdf/ zijn zonder studentnummers. Vraag medeauteurs om toestemming voor publicatie.
+- Test na livegang op securityheaders.com en observatory.mozilla.org.
+
+BELANGRIJK: zet de HELE map online (index.html, app.js, nlkompas.mp4 en de mappen a/ en pdf/),
+niet alleen index.html. Anders ontbreken afbeeldingen, video en functies.
+Pak de zip eerst uit; sleep daarna de uitgepakte map (met index.html direct erin) naar Vercel.
+De site opent standaard in de Matchday-stijl.
